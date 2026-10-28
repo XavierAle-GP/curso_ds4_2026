@@ -11,11 +11,15 @@
     <h2>Movies</h2>
     <p>Welcome to the Movie Database!</p>
     <ul>
-        {% for movie in movies %}
-            <li>{ % if movie.poster_url %}
-                <img src="{{ movie.poster_url }}" alt="{{ movie.movie_title }} poster" width="100">
-            {% endif %}
-            <span>{{ movie.movie_title }} ({{ movie.release_date }})</span>
+        {% for movie in rows %}
+            <li>
+                { % if movie.poster_url %}
+                    <img src="{{ movie.poster_url }}" alt="{{ movie.movie_title }} poster" width="100">
+                {% endif %}
+                <span>
+                    {{ movie.movie_title }} ({{ movie.release_date }})
+                </span>
+            </li>
         {% endfor %}
     </ul>  
 </body>

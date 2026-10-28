@@ -9,7 +9,7 @@
 <body> 
     <h1>My Movie Database</h1>
     <ul>
-    {% for movie in movies %}
+    {% for movie in rows %}
         <li>{{ movie.movie_title }} ({{ movie.release_date }})</li>
     {% endfor %}
     </ul>   
