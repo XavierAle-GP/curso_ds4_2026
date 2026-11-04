@@ -3,8 +3,7 @@ id,created_at,movie_title,release_date,poster_url,username
 2,2026-10-23 16:23:00,The Empire strikes back,1980-05-21,https://m.media-amazon.com/images/M/MV5BZWQyNTJkMTAtZWQ0Zi00NGFlLWI2ZDktNTA4MzM5NDQ0MTk4XkEyXkFqcGc@.jpg,fcirettg
 3,2026-10-24 16:23:00,Cars,2006-06-09,https://www.imdb.com/es/title/tt0317219/mediaviewer/rm3794114560/?ref_=tt_ov_i,Zero
 4,2026-10-25 16:23:00,proyect hail mary,2026-03-20,https://m.media-amazon.com/images/M/MV5BOWU1YTI0MzUtZGQ2OC00N2M0LTlhZmUtZTgzNGEyYTFkZDM2XkEyXkFqcGc@._V1_.jpg,senna
-5,2026-10-26 16:23:00,"Blood in Blood Out
-",1993-04-30,https://www.imdb.com/title/tt0106469/mediaviewer/rm1606944768/?ref_=tt_ov_i,paulitorico
+5,2026-10-26 16:23:00,"Blood in Blood Out",1993-04-30,https://www.imdb.com/title/tt0106469/mediaviewer/rm1606944768/?ref_=tt_ov_i,paulitorico
 6,2026-10-27 16:23:00,Whiplash,2014-01-14,https://m.media-amazon.com/images/M/MV5BMjM0NmUzOWUtN2I0Mi00NTRiLWJmNzItZDE2YWIwNDIwNmEzXkEyXkFqcGc@.jpg,naruto
 7,2026-10-28 16:23:00,El Camino,2019-10-11,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTImJOmoT5Ai3bgZzlghhWpD2uFvQNnDSe0Lvd7ltFbMRrWWH5y1cmXhs0&s=10,ale
 8,2026-10-29 16:23:00,Scooby doo,2002-06-14,https://m.media-amazon.com/images/M/MV5BMTg4MzMzMTY0OF5BMl5BanBnXkFtZTYwNzM3MTg2._V1_.jpg,senna
