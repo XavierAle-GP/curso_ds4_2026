@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <title>My movie Database</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/movie_styles.css')}}">
+</head>
+
+<body> 
+    <h1>My Movie Database</h1>
+    <h2>Stars</h2>
+    <p>Welcome to the Star Details Database!</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Birth Date</th>
+                <th>Nationality</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for star in rows %}
+            <tr>
+                <td>{{ star.name }}</td>
+                <td>{{ star.birth_date }}</td>
+                <td>{{ star.nationality }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+</body>
