@@ -43,5 +43,14 @@ def movie_detail(movie_id):
     We hace to create a new template stars.html and star_detail.html to display the list of stars and their details.
     The route should be /stars and /star_detail/<int:star_id> respectively."""
 
+    @app.route('/stars')
+def stars():
+    db_path = 'movies.db'
+    conn = db.open_database(db_path)
+    query = "SELECT * FROM movies ORDER BY release_date DESC;"
+    rows = db.retrieve_data_with_query(conn, query)
+    db.close_database(conn)
+    return render_template('stars.html', rows=rows)
+
 if __name__ == '__main__':
     app.run(debug=True) 

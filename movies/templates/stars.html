@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <title>My movie Database</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/movie_styles.css')}}">
+</head>
+
+<body> 
+    <h1>My Movie Database</h1>
+    <h2>Stars</h2>
+    <p>Welcome to the Star Database!</p>
+    <ul>
+        {% for star in rows %}
+            <li>
+                {% if star.image_url %}
+                    <img src="{{ star.image_url }}" alt="{{ star.name }} image" width="100">
+                {% endif %}
+                <span>
+                    {{ star.name }}
+                </span>
+            </li>
+        {% endfor %}
+    </ul>  
+</body>
